@@ -1,6 +1,21 @@
 {
  "schema": 2,
  "entries": {
+  "intel|google_gemini|2026-12-03": {
+   "last": "2026-12-03T19:03:07"
+  },
+  "intel|openrouter|2026-12-03": {
+   "last": "2026-12-03T19:03:07"
+  },
+  "intel|morph_labs|2026-12-03": {
+   "last": "2026-12-03T19:03:07"
+  },
+  "or|free|~recursive/flint-latest:free": {
+   "last": "2026-12-03T19:03:07"
+  },
+  "or|free|recursive/flint-v1.1:free": {
+   "last": "2026-12-03T19:03:07"
+  },
   "intel|kiro|2026-12-01": {
    "last": "2026-12-02T19:03:08"
   },
@@ -761,5 +776,5 @@
    "last": "2026-11-04T22:47:26"
   }
  },
- "updated": "2026-12-02T19:03:10"
+ "updated": "2026-12-03T19:03:09"
 }
