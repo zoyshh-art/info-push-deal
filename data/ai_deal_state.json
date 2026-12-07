@@ -1,6 +1,21 @@
 {
  "schema": 2,
  "entries": {
+  "mnfst|provider|Inpherio": {
+   "last": "2026-12-07T19:03:08"
+  },
+  "mnfst|model|Inpherio|qwen3.5:2b": {
+   "last": "2026-12-07T19:03:08"
+  },
+  "mnfst|model|Inpherio|qwen3.5:0.8b": {
+   "last": "2026-12-07T19:03:08"
+  },
+  "mnfst|model|Inpherio|granite3.3:2b": {
+   "last": "2026-12-07T19:03:08"
+  },
+  "mnfst|quota|Inpherio|eb6a5a8557": {
+   "last": "2026-12-07T19:03:08"
+  },
   "intel|morph_labs|2026-12-06": {
    "last": "2026-12-06T19:03:07"
   },
@@ -797,5 +812,5 @@
    "last": "2026-11-04T22:47:26"
   }
  },
- "updated": "2026-12-06T19:03:09"
+ "updated": "2026-12-07T19:03:10"
 }
