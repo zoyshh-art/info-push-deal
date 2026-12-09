@@ -1,6 +1,18 @@
 {
  "schema": 2,
  "entries": {
+  "intel|moss|2026-12-09": {
+   "last": "2026-12-09T19:03:09"
+  },
+  "intel|fireworks_ai|2026-12-09": {
+   "last": "2026-12-09T19:03:09"
+  },
+  "intel|inference_net|2026-12-09": {
+   "last": "2026-12-09T19:03:09"
+  },
+  "or|free|meta/muse-ember-1.1:free": {
+   "last": "2026-12-09T19:03:09"
+  },
   "mnfst|provider|Inpherio": {
    "last": "2026-12-07T19:03:08"
   },
@@ -812,5 +824,5 @@
    "last": "2026-11-04T22:47:26"
   }
  },
- "updated": "2026-12-07T19:03:10"
+ "updated": "2026-12-09T19:03:11"
 }
