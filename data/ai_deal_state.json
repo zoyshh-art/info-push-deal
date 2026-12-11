@@ -1,6 +1,24 @@
 {
  "schema": 2,
  "entries": {
+  "mnfst|provider|Vaaya": {
+   "last": "2026-12-11T19:03:06"
+  },
+  "mnfst|model|Vaaya|openai/gpt-oss-120b:free": {
+   "last": "2026-12-11T19:03:06"
+  },
+  "mnfst|model|Vaaya|deepseek/deepseek-v4-flash:free": {
+   "last": "2026-12-11T19:03:06"
+  },
+  "mnfst|model|Vaaya|google/gemma-4-26b-a4b-it:free": {
+   "last": "2026-12-11T19:03:06"
+  },
+  "mnfst|model|Vaaya|openai/gpt-oss-20b:free": {
+   "last": "2026-12-11T19:03:06"
+  },
+  "mnfst|quota|Vaaya|1a3564e1ec": {
+   "last": "2026-12-11T19:03:06"
+  },
   "intel|fireworks_ai|2026-12-10": {
    "last": "2026-12-10T19:03:07"
   },
@@ -842,5 +860,5 @@
    "last": "2026-11-04T22:47:26"
   }
  },
- "updated": "2026-12-10T19:03:09"
+ "updated": "2026-12-11T19:03:08"
 }
