@@ -1,6 +1,24 @@
 {
  "schema": 2,
  "entries": {
+  "intel|aliyun_qwen|2026-12-12": {
+   "last": "2026-12-13T19:03:05"
+  },
+  "intel|cloudflare_workers_ai|2026-12-12": {
+   "last": "2026-12-13T19:03:05"
+  },
+  "intel|cerebras|2026-12-12": {
+   "last": "2026-12-13T19:03:05"
+  },
+  "intel|inference_net|2026-12-12": {
+   "last": "2026-12-13T19:03:05"
+  },
+  "intel|iflytek_spark|2026-12-12": {
+   "last": "2026-12-13T19:03:05"
+  },
+  "intel|inception_labs|2026-12-12": {
+   "last": "2026-12-13T19:03:05"
+  },
   "intel|google_gemini|2026-12-11": {
    "last": "2026-12-12T19:03:07"
   },
@@ -863,5 +881,5 @@
    "last": "2026-11-04T22:47:26"
   }
  },
- "updated": "2026-12-12T19:03:09"
+ "updated": "2026-12-13T19:03:07"
 }
