@@ -1,6 +1,21 @@
 {
  "schema": 2,
  "entries": {
+  "intel|google_gemini|2026-12-16": {
+   "last": "2026-12-16T19:03:08"
+  },
+  "intel|deepseek|2026-12-16": {
+   "last": "2026-12-16T19:03:08"
+  },
+  "intel|moonshot_kimi|2026-12-16": {
+   "last": "2026-12-16T19:03:08"
+  },
+  "or|free|google/lyria-4": {
+   "last": "2026-12-16T19:03:08"
+  },
+  "or|free|scaledown/toolcall-fast:free": {
+   "last": "2026-12-16T19:03:08"
+  },
   "intel|moss|2026-12-14": {
    "last": "2026-12-14T19:03:11"
   },
@@ -893,5 +908,5 @@
    "last": "2026-11-04T22:47:26"
   }
  },
- "updated": "2026-12-14T19:03:12"
+ "updated": "2026-12-16T19:03:09"
 }
