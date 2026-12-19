@@ -1,6 +1,30 @@
 {
  "schema": 2,
  "entries": {
+  "intel|aliyun_qwen|2026-12-19": {
+   "last": "2026-12-19T19:03:14"
+  },
+  "intel|kiro|2026-12-19": {
+   "last": "2026-12-19T19:03:14"
+  },
+  "mnfst|provider|CLōD": {
+   "last": "2026-12-19T19:03:14"
+  },
+  "mnfst|model|CLōD|clod/gemma-4-31b-it": {
+   "last": "2026-12-19T19:03:14"
+  },
+  "mnfst|model|CLōD|clod/qwen3p5-9b": {
+   "last": "2026-12-19T19:03:14"
+  },
+  "mnfst|model|CLōD|clod/trinity-mini": {
+   "last": "2026-12-19T19:03:14"
+  },
+  "mnfst|quota|CLōD|7c54757583": {
+   "last": "2026-12-19T19:03:14"
+  },
+  "or|free|prime-intellect/intellect-4:free": {
+   "last": "2026-12-19T19:03:14"
+  },
   "intel|moss|2026-12-18": {
    "last": "2026-12-18T19:03:30"
   },
@@ -935,5 +959,5 @@
    "last": "2026-11-04T22:47:26"
   }
  },
- "updated": "2026-12-18T19:03:31"
+ "updated": "2026-12-19T19:03:16"
 }
