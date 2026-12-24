@@ -1,6 +1,27 @@
 {
  "schema": 2,
  "entries": {
+  "intel|tencent_hunyuan|2026-12-23": {
+   "last": "2026-12-24T19:03:13"
+  },
+  "intel|anthropic|2026-12-23": {
+   "last": "2026-12-24T19:03:13"
+  },
+  "intel|groq|2026-12-23": {
+   "last": "2026-12-24T19:03:13"
+  },
+  "intel|ai21_labs|2026-12-23": {
+   "last": "2026-12-24T19:03:13"
+  },
+  "intel|inference_net|2026-12-23": {
+   "last": "2026-12-24T19:03:13"
+  },
+  "mnfst|model|Vaaya|qwen/qwen3-embedding-8b:free": {
+   "last": "2026-12-24T19:03:13"
+  },
+  "mnfst|quota|Vaaya|fb6a9f2986": {
+   "last": "2026-12-24T19:03:13"
+  },
   "intel|modal|2026-12-20": {
    "last": "2026-12-20T19:03:12"
   },
@@ -962,5 +983,5 @@
    "last": "2026-11-04T22:47:26"
   }
  },
- "updated": "2026-12-20T19:03:14"
+ "updated": "2026-12-24T19:03:14"
 }
