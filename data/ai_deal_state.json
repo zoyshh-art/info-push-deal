@@ -1,6 +1,78 @@
 {
  "schema": 2,
  "entries": {
+  "intel|fireworks_ai|2026-12-31": {
+   "last": "2026-12-31T19:03:09"
+  },
+  "intel|google_gemini|2026-12-31": {
+   "last": "2026-12-31T19:03:09"
+  },
+  "intel|inference_net|2026-12-31": {
+   "last": "2026-12-31T19:03:09"
+  },
+  "intel|modal|2026-12-31": {
+   "last": "2026-12-31T19:03:09"
+  },
+  "intel|moss|2026-12-31": {
+   "last": "2026-12-31T19:03:09"
+  },
+  "intel|qiniu|2026-12-31": {
+   "last": "2026-12-31T19:03:09"
+  },
+  "intel|together_ai|2026-12-31": {
+   "last": "2026-12-31T19:03:09"
+  },
+  "intel|volcengine_doubao|2026-12-31": {
+   "last": "2026-12-31T19:03:09"
+  },
+  "mnfst|provider|FLOPMesh": {
+   "last": "2026-12-31T19:03:09"
+  },
+  "mnfst|model|FLOPMesh|qwen/qwen3-14b": {
+   "last": "2026-12-31T19:03:09"
+  },
+  "mnfst|model|FLOPMesh|qwen/qwen3-32b-fp8": {
+   "last": "2026-12-31T19:03:09"
+  },
+  "mnfst|model|FLOPMesh|qwen/qwen2.5-14b-instruct": {
+   "last": "2026-12-31T19:03:09"
+  },
+  "mnfst|model|FLOPMesh|qwen/qwen3-4b": {
+   "last": "2026-12-31T19:03:09"
+  },
+  "mnfst|quota|FLOPMesh|0ee6240883": {
+   "last": "2026-12-31T19:03:09"
+  },
+  "mnfst|provider|deRouter": {
+   "last": "2026-12-31T19:03:09"
+  },
+  "mnfst|model|deRouter|coder3101/gemma-4-31B-it-heretic-TEE": {
+   "last": "2026-12-31T19:03:09"
+  },
+  "mnfst|quota|deRouter|402943d15c": {
+   "last": "2026-12-31T19:03:09"
+  },
+  "mnfst|provider|dl.new": {
+   "last": "2026-12-31T19:03:09"
+  },
+  "mnfst|model|dl.new|deepseek/deepseek-v4.1-flash-1214": {
+   "last": "2026-12-31T19:03:09"
+  },
+  "mnfst|quota|dl.new|882bafe791": {
+   "last": "2026-12-31T19:03:09"
+  },
+  "mnfst|provider|InferDex": {
+   "last": "2026-12-31T19:03:09"
+  },
+  "mnfst|model|InferDex|inferdex/muse-ember-1.1:free": {
+   "last": "2026-12-31T19:03:09"
+  },
+  "mnfst|quota|InferDex|fadca0ee67": {
+   "last": "2026-12-31T19:03:09"
+  },
+  "mnfst|model|NVIDIA NIM|moonshotai/kimi-k3.1-pro": {
+   "last": "2026-12-31T19:03:09"
+  },
   "intel|deepinfra|2026-12-30": {
    "last": "2026-12-30T19:03:11"
   },
@@ -1109,5 +1181,5 @@
    "last": "2026-11-04T22:47:26"
   }
  },
- "updated": "2026-12-30T19:03:12"
+ "updated": "2026-12-31T19:03:11"
 }
